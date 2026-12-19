@@ -93,9 +93,8 @@
 | 🚑 **HealthNet** | AI healthcare provider verification: cross-checks the NPI registry, website and phone data | Next.js · Node.js | [Code](https://github.com/Shreyash289/HealthNet) · [Live](https://health-net-pink.vercel.app/) |
 | 💜 **CAREVIA** | Connects survivors of acid attacks and fires with NGOs and hiring companies | Web | [Live](https://carevia-pi-mocha.vercel.app/) |
 | 📰 **PULSE-R24** | Filters news by date, state and field, builds PDF reports and mass-mails them | Python · REST APIs · SMTP | [Live](https://pluse-r24-scim.vercel.app/#/) |
-| 🔍 **TruthLens AI** | AI tool that decodes and fact-checks content | React · TypeScript · Supabase | [Code](https://github.com/Shreyash289/truthlens-ai) |
 | 🩺 **EvoDoc** | Hospital portal for patient intake, appointments and records | JavaScript | [Code](https://github.com/Shreyash289/EvoDoc) |
-| 🌾 **FedAgriXAI** | Federated + explainable AI for agriculture | Python | [Code](https://github.com/Shreyash289/FedAgriXAI) |
+| 🌾 **FedAgriXAI** | Crop disease detection with federated learning and Grad-CAM explanations | Python | [Code](https://github.com/Shreyash289/FedAgriXAI) |
 | 🏠 **Hostel Maintenance Tracker** | Room maintenance complaint tracker | MERN · Docker | [Code](https://github.com/Shreyash289/Hostel-Maintenance-Tracker) |
 
 ---
